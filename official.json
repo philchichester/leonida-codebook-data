@@ -1,13 +1,31 @@
 {
- "updated_at": "2026-12-03T13:43:31+00:00",
+ "updated_at": "2026-12-04T17:21:54+00:00",
  "accounts": {
   "RockstarGames": {
    "id": "29758446",
    "name": "Rockstar Games",
-   "since_id": "2127779665615942050"
+   "since_id": "2128591922537132456"
   }
  },
  "posts": [
+  {
+   "id": "2128591922537132456",
+   "handle": "RockstarGames",
+   "name": "Rockstar Games",
+   "text": "Grand Theft Auto VI has advanced to Round 2 of The Game Awards Players' Voice award. Thank you so much for the support!\n\nVoting for Round 2 is open until Saturday, December 6 at 9 p.m. ET: https://t.co/Ml1pSPHYf0 https://t.co/FmHfsy4fXG",
+   "created_at": "2026-12-03T20:47:16Z",
+   "url": "https://x.com/RockstarGames/status/2128591922537132456",
+   "vi": true
+  },
+  {
+   "id": "2128539837795828059",
+   "handle": "RockstarGames",
+   "name": "Rockstar Games",
+   "text": "New additions to the Grand Theft Auto VI Collection are now available at the Rockstar Store.\n\nIncluding Vice City Manatees gear, the I Heart VC Collection, the Baddie Tee, and much more.\n\nShop now: https://t.co/A2NWOzyCHK https://t.co/4aRE1hCz0A",
+   "created_at": "2026-12-03T17:20:18Z",
+   "url": "https://x.com/RockstarGames/status/2128539837795828059",
+   "vi": true
+  },
   {
    "id": "2127533181519696089",
    "handle": "RockstarGames",
@@ -169,19 +187,37 @@
    "created_at": "2026-10-15T15:18:09Z",
    "url": "https://x.com/RockstarGames/status/2110752095024332886",
    "vi": true
-  },
-  {
-   "id": "2110717537964953810",
-   "handle": "RockstarGames",
-   "name": "Rockstar Games",
-   "text": "Watch the Grand Theft Auto VI Launch Trailer, featuring the debut of “Flower in a Hurricane\" from original score composers Justice feat. Tame Impala, SZA, and King Gizzard & The Lizard Wizard.\n\nGrand Theft Auto VI arrives November 19: https://t.co/WC41QIhkKd https://t.co/KpnUHs47JC",
-   "created_at": "2026-10-15T13:00:50Z",
-   "url": "https://x.com/RockstarGames/status/2110717537964953810",
-   "vi": true
   }
  ],
  "fallback": false,
  "recent": [
+  {
+   "id": "2128591922537132456",
+   "handle": "RockstarGames",
+   "name": "Rockstar Games",
+   "text": "Grand Theft Auto VI has advanced to Round 2 of The Game Awards Players' Voice award. Thank you so much for the support!\n\nVoting for Round 2 is open until Saturday, December 6 at 9 p.m. ET: https://t.co/Ml1pSPHYf0 https://t.co/FmHfsy4fXG",
+   "created_at": "2026-12-03T20:47:16Z",
+   "url": "https://x.com/RockstarGames/status/2128591922537132456",
+   "vi": true
+  },
+  {
+   "id": "2128539837795828059",
+   "handle": "RockstarGames",
+   "name": "Rockstar Games",
+   "text": "New additions to the Grand Theft Auto VI Collection are now available at the Rockstar Store.\n\nIncluding Vice City Manatees gear, the I Heart VC Collection, the Baddie Tee, and much more.\n\nShop now: https://t.co/A2NWOzyCHK https://t.co/4aRE1hCz0A",
+   "created_at": "2026-12-03T17:20:18Z",
+   "url": "https://x.com/RockstarGames/status/2128539837795828059",
+   "vi": true
+  },
+  {
+   "id": "2128504678862205000",
+   "handle": "RockstarGames",
+   "name": "Rockstar Games",
+   "text": "Get ready for the most wonderful time of the year in Southern San Andreas. \n\nWarm up with 2X GTA$ and RP on FIB Files and 3X GTA$ and RP on Money Laundering and Operation Paper Trail Missions through December 9: https://t.co/afvv27btm3 https://t.co/esavUySGFH",
+   "created_at": "2026-12-03T15:00:35Z",
+   "url": "https://x.com/RockstarGames/status/2128504678862205000",
+   "vi": false
+  },
   {
    "id": "2127779665615942050",
    "handle": "RockstarGames",

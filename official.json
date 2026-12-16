@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-14T00:04:21+00:00",
+ "updated_at": "2026-12-16T05:46:35+00:00",
  "accounts": {
   "RockstarGames": {
    "id": "29758446",
    "name": "Rockstar Games",
-   "since_id": "2131403636005605496"
+   "since_id": "2132851926576296346"
   }
  },
  "posts": [
@@ -191,6 +191,15 @@
  ],
  "fallback": false,
  "recent": [
+  {
+   "id": "2132851926576296346",
+   "handle": "RockstarGames",
+   "name": "Rockstar Games",
+   "text": "GTA+ Members can now claim the Benefactor LRC GT supercar, festive costumes, and more in GTA Online this holiday season: https://t.co/Baqc10A5Vn https://t.co/ZLV7by2lMP",
+   "created_at": "2026-12-15T14:55:00Z",
+   "url": "https://x.com/RockstarGames/status/2132851926576296346",
+   "vi": false
+  },
   {
    "id": "2131403636005605496",
    "handle": "RockstarGames",

@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-17T16:51:26+00:00",
+ "updated_at": "2026-12-17T21:00:16+00:00",
  "accounts": {
   "RockstarGames": {
    "id": "29758446",
    "name": "Rockstar Games",
-   "since_id": "2133577963966767181"
+   "since_id": "2133623260868718758"
   }
  },
  "posts": [
@@ -191,6 +191,15 @@
  ],
  "fallback": false,
  "recent": [
+  {
+   "id": "2133623260868718758",
+   "handle": "RockstarGames",
+   "name": "Rockstar Games",
+   "text": "GTA+ Members on PS5 and XBOX Series X|S with an active NBA 2K account can play NBA 2K27 as part of the GTA+ Games Library until January 15. \n\nNow until March 31, GTA+ Members can also download a special NBA 2K27 GTA+ Bonus Pack.\n\nLearn more: https://t.co/muSe4ksPaa https://t.co/9ImE0te2R8",
+   "created_at": "2026-12-17T18:00:00Z",
+   "url": "https://x.com/RockstarGames/status/2133623260868718758",
+   "vi": false
+  },
   {
    "id": "2133577963966767181",
    "handle": "RockstarGames",

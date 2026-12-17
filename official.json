@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-16T05:46:35+00:00",
+ "updated_at": "2026-12-17T16:51:26+00:00",
  "accounts": {
   "RockstarGames": {
    "id": "29758446",
    "name": "Rockstar Games",
-   "since_id": "2132851926576296346"
+   "since_id": "2133577963966767181"
   }
  },
  "posts": [
@@ -191,6 +191,15 @@
  ],
  "fallback": false,
  "recent": [
+  {
+   "id": "2133577963966767181",
+   "handle": "RockstarGames",
+   "name": "Rockstar Games",
+   "text": "Claim a free Maibatsu MonstroCiti (Off-Road) in GTA Online and show the snow blanketing Los Santos and Blaine County who’s boss.\n\nGet it at Southern San Andreas Super Autos Dec. 17–Jan. 6, plus enjoy special seasonal decorations, festive modes, and more: https://t.co/afvv27btm3 https://t.co/pKV3cMroaK",
+   "created_at": "2026-12-17T15:00:01Z",
+   "url": "https://x.com/RockstarGames/status/2133577963966767181",
+   "vi": false
+  },
   {
    "id": "2132851926576296346",
    "handle": "RockstarGames",

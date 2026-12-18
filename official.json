@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-17T21:00:16+00:00",
+ "updated_at": "2026-12-18T18:18:25+00:00",
  "accounts": {
   "RockstarGames": {
    "id": "29758446",
    "name": "Rockstar Games",
-   "since_id": "2133623260868718758"
+   "since_id": "2133940347747143868"
   }
  },
  "posts": [
@@ -191,6 +191,15 @@
  ],
  "fallback": false,
  "recent": [
+  {
+   "id": "2133940347747143868",
+   "handle": "RockstarGames",
+   "name": "Rockstar Games",
+   "text": "Rockstar Propaganda email newsletter subscribers can get the White Festive Reindeer Hat in GTA Online by logging in and playing, now through Dec 31 (delivered within 72 hours of logging in).\n\nNot on the list? Sign up now at https://t.co/9FGJCUAsh0 https://t.co/Z0aEAilk96",
+   "created_at": "2026-12-18T15:00:00Z",
+   "url": "https://x.com/RockstarGames/status/2133940347747143868",
+   "vi": false
+  },
   {
    "id": "2133623260868718758",
    "handle": "RockstarGames",
